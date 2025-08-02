@@ -1,0 +1,201 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1e1e2f;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #2b2b3c;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #00ffd0;
+  
+}
+
+.tagline {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+}
+
+.chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+  margin-bottom: 60px;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.user {
+  background-color: #007aff;
+  align-self: flex-end;
+}
+
+.bot {
+  background-color: #444;
+  align-self: flex-start;
+}
+
+#chat-form {
+  position: absolute;
+  bottom: 0;
+  left: 250px;
+  right: 0;
+  display: flex;
+  background: #2b2b3c;
+  padding: 10px;
+  border-top: 1px solid #444;
+}
+
+#user-input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+  background: #1e1e2f;
+  color: white;
+}
+
+button {
+  margin-left: 10px;
+  background: #00ffd0;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 10px 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ccc;
+  font-weight: bold;
+  display: block;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #1e1e2f;
+  color: #00ffd0;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 0rem; /* or something small like 0.5rem */
+  
+  
+}
+
+.dashboard h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 0.5rem; /* reduce this as needed */
+}
+
+.card {
+  flex: 0 0 350px;
+  background: #2b2b3c;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 255, 208, 0.1);
+  white-space: normal;
+}
+
+.card h3 {
+  color: #00ffd0;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card ul li {
+  margin: 5px 0;
+}
+
+.chart-wrapper {
+  margin-top: 20px;
+  background-color: #1e1e2f;
+  border-radius: 10px;
+  padding: 10px;
+}
+canvas {
+  width: 100% !important;
+  max-width: 100%;
+  height: auto !important;
+}
+
+.partner-analytics {
+  grid-column: span 2;    /* Makes it span 2 columns (wider) */
+  height: 250px;          /* Set fixed height, shorter vertically */
+  overflow-y: auto;       /* Scroll inside if content is taller */
+}
+
+.plans {
+  height: 150px;          /* Shorter height */
+  overflow-y: auto;       /* Scroll if needed */
+}
+
+button {
+  background-color: #222;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+.break {
+  display: block;
+}
